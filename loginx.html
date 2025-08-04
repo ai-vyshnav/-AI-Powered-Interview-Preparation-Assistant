@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login | Interview Simulator</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+</head>
+<body>
+  <div class="wrapper">
+    <form id="authForm">
+      <h1 id="formTitle">LOGIN</h1>
+
+      <div class="input-box">
+        <input type="text" id="username" placeholder="Username" required />
+        <i class="bx bxs-user"></i>
+      </div>
+
+      <div class="input-box">
+        <input type="text" id="interviewId" placeholder="Interview ID" required />
+        <i class="bx bxs-id-card"></i>
+      </div>
+
+      <div class="remember-forgot">
+        <label><input type="checkbox" /> Remember me</label>
+        <a href="#">Forgot Interview ID?</a>
+      </div>
+
+      <button type="submit" class="btn" id="submitBtn">Login</button>
+
+      <div class="register-link">
+        <p id="switchText">
+          Don't have an account? <a href="#" id="switchMode">Register</a>
+        </p>
+      </div>
+    </form>
+  </div>
+
+  <script>
+    const form = document.getElementById("authForm");
+    const formTitle = document.getElementById("formTitle");
+    const submitBtn = document.getElementById("submitBtn");
+    const switchMode = document.getElementById("switchMode");
+    const switchText = document.getElementById("switchText");
+
+    let isLogin = true;
+
+    switchMode.addEventListener("click", function (e) {
+      e.preventDefault();
+      isLogin = !isLogin;
+
+      if (isLogin) {
+        formTitle.textContent = "LOGIN";
+        submitBtn.textContent = "Login";
+        switchText.innerHTML = `Don't have an account? <a href="#" id="switchMode">Register</a>`;
+      } else {
+        formTitle.textContent = "SIGN UP";
+        submitBtn.textContent = "Register";
+        switchText.innerHTML = `Already have an account? <a href="#" id="switchMode">Login</a>`;
+      }
+
+      // re-attach the event listener to the new anchor tag
+      document.getElementById("switchMode").addEventListener("click", arguments.callee);
+    });
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      const username = document.getElementById("username").value.trim();
+      const interviewId = document.getElementById("interviewId").value.trim();
+
+      if (!username || !interviewId) {
+        alert("Please fill all fields.");
+        return;
+      }
+
+      let users = JSON.parse(localStorage.getItem("users")) || {};
+
+      if (isLogin) {
+        if (users[username] && users[username] === interviewId) {
+          alert("Login successful!");
+          window.location.href = "index_finall.html"; // or your main dashboard
+        } else {
+          alert("Invalid credentials!");
+        }
+      } else {
+        if (users[username]) {
+          alert("Username already exists!");
+        } else {
+          users[username] = interviewId;
+          localStorage.setItem("users", JSON.stringify(users));
+          alert("Account created! You can now log in.");
+          isLogin = true;
+          formTitle.textContent = "LOGIN";
+          submitBtn.textContent = "Login";
+          switchText.innerHTML = `Don't have an account? <a href="#" id="switchMode">Register</a>`;
+          document.getElementById("switchMode").addEventListener("click", switchMode.click);
+        }
+      }
+    });
+  </script>
+</body>
+</html>

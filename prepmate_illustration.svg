@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <!-- Definitions -->
+  <defs>
+    <!-- Gradients -->
+    <linearGradient id="bg-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f9fafb" />
+      <stop offset="100%" stop-color="#f3f4f6" />
+    </linearGradient>
+    
+    <linearGradient id="accent-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#7c3aed" />
+    </linearGradient>
+    
+    <linearGradient id="secondary-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60a5fa" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+    
+    <!-- Shadow filter -->
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="#0000001a" />
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="800" height="500" fill="url(#bg-gradient)" rx="20" ry="20" />
+  
+  <!-- Left side: Interview scene -->
+  <g transform="translate(100, 100)">
+    <!-- Person 1 (Interviewer) -->
+    <circle cx="150" cy="100" r="50" fill="#e0e7ff" stroke="#4f46e5" stroke-width="2" />
+    <circle cx="150" cy="70" r="20" fill="#4f46e5" />
+    <rect x="120" y="100" width="60" height="80" rx="10" fill="#4f46e5" />
+    
+    <!-- Person 2 (Interviewee) -->
+    <circle cx="300" cy="100" r="50" fill="#e0f2fe" stroke="#3b82f6" stroke-width="2" />
+    <circle cx="300" cy="70" r="20" fill="#3b82f6" />
+    <rect x="270" y="100" width="60" height="80" rx="10" fill="#3b82f6" />
+    
+    <!-- Speech bubbles -->
+    <path d="M180,60 Q220,40 240,60 L240,90 Q220,110 180,90 Z" fill="white" stroke="#4f46e5" stroke-width="2" />
+    <path d="M270,60 Q230,40 210,60 L210,90 Q230,110 270,90 Z" fill="white" stroke="#3b82f6" stroke-width="2" />
+    
+    <!-- Text in speech bubbles (simplified) -->
+    <line x1="190" y1="70" x2="230" y2="70" stroke="#4f46e5" stroke-width="2" />
+    <line x1="190" y1="80" x2="220" y2="80" stroke="#4f46e5" stroke-width="2" />
+    
+    <line x1="220" y1="70" x2="260" y2="70" stroke="#3b82f6" stroke-width="2" />
+    <line x1="230" y1="80" x2="260" y2="80" stroke="#3b82f6" stroke-width="2" />
+  </g>
+  
+  <!-- Right side: AI and technology elements -->
+  <g transform="translate(450, 100)">
+    <!-- AI brain/circuit -->
+    <circle cx="150" cy="100" r="80" fill="white" stroke="url(#accent-gradient)" stroke-width="3" filter="url(#shadow)" />
+    
+    <!-- Circuit patterns -->
+    <path d="M100,80 L130,80 L130,120 L170,120 L170,150" fill="none" stroke="url(#accent-gradient)" stroke-width="2" />
+    <path d="M200,80 L170,80 L170,60 L130,60 L130,30" fill="none" stroke="url(#accent-gradient)" stroke-width="2" />
+    <path d="M100,120 L120,120 L120,150" fill="none" stroke="url(#accent-gradient)" stroke-width="2" />
+    <path d="M200,120 L180,120 L180,150" fill="none" stroke="url(#accent-gradient)" stroke-width="2" />
+    
+    <!-- Nodes -->
+    <circle cx="100" cy="80" r="5" fill="url(#accent-gradient)" />
+    <circle cx="130" cy="80" r="5" fill="url(#accent-gradient)" />
+    <circle cx="130" cy="120" r="5" fill="url(#accent-gradient)" />
+    <circle cx="170" cy="120" r="5" fill="url(#accent-gradient)" />
+    <circle cx="170" cy="150" r="5" fill="url(#accent-gradient)" />
+    <circle cx="200" cy="80" r="5" fill="url(#accent-gradient)" />
+    <circle cx="170" cy="80" r="5" fill="url(#accent-gradient)" />
+    <circle cx="170" cy="60" r="5" fill="url(#accent-gradient)" />
+    <circle cx="130" cy="60" r="5" fill="url(#accent-gradient)" />
+    <circle cx="130" cy="30" r="5" fill="url(#accent-gradient)" />
+    <circle cx="100" cy="120" r="5" fill="url(#accent-gradient)" />
+    <circle cx="120" cy="120" r="5" fill="url(#accent-gradient)" />
+    <circle cx="120" cy="150" r="5" fill="url(#accent-gradient)" />
+    <circle cx="200" cy="120" r="5" fill="url(#accent-gradient)" />
+    <circle cx="180" cy="120" r="5" fill="url(#accent-gradient)" />
+    <circle cx="180" cy="150" r="5" fill="url(#accent-gradient)" />
+    
+    <!-- Central AI core -->
+    <circle cx="150" cy="100" r="20" fill="url(#accent-gradient)" />
+    <text x="150" y="105" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="white">AI</text>
+  </g>
+  
+  <!-- Bottom: PrepMate branding -->
+  <g transform="translate(400, 400)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" fill="url(#accent-gradient)">PrepMate</text>
+    <text x="0" y="30" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#4b5563">AI-Powered Interview Preparation</text>
+  </g>
+  
+  <!-- Connecting elements -->
+  <path d="M400,150 C450,150 450,250 400,250" fill="none" stroke="url(#secondary-gradient)" stroke-width="3" stroke-dasharray="10,5" />
+  <circle cx="400" cy="150" r="8" fill="url(#secondary-gradient)" />
+  <circle cx="400" cy="250" r="8" fill="url(#secondary-gradient)" />
+</svg>

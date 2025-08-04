@@ -1,0 +1,450 @@
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>PrepMate - Professional AI Interview Coach</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet"/>
+  <style>
+   body {
+      font-family: "Inter", sans-serif;
+    }
+  </style>
+ </head>
+ <body class="min-h-screen flex flex-col bg-gradient-to-br from-blue-100 via-blue-200 to-blue-300">
+  <!-- PAGE 1: Home -->
+  <div class="flex-grow max-w-7xl mx-auto px-6 py-12" id="page-home">
+   <header class="bg-white shadow-md rounded-lg">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between rounded-lg">
+     <div class="flex items-center space-x-3">
+      <img alt="Logo with AI letters in blue and white background, modern style" class="w-12 h-12 rounded-md" height="48" src="https://storage.googleapis.com/a1aa/image/ffdddd8b-da87-4345-1e02-6caba44bc3a0.jpg" width="48"/>
+      <h1 class="text-2xl font-semibold text-gray-900">PrepMate</h1>
+     </div>
+     <!-- Desktop Navigation -->
+     <nav aria-label="Primary navigation" class="hidden md:flex space-x-8 text-gray-700 font-medium">
+      <a class="hover:text-blue-600 transition cursor-pointer" href="#" id="nav-how-it-works">How It Works</a>
+      <a class="hover:text-blue-600 transition cursor-pointer" href="#" id="nav-features">Features</a>
+      <a class="hover:text-blue-600 transition cursor-pointer" href="#" id="nav-get-started">Get Started</a>
+      <a class="hover:text-blue-600 transition cursor-pointer" href="#" id="nav-contact">Contact Us</a>
+     </nav>
+     <!-- Mobile Navigation -->
+     <button type="button" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false" class="md:hidden text-gray-700 focus:outline-none focus:ring-2 focus:ring-blue-600" id="mobile-menu-button">
+      <i class="fas fa-bars fa-lg"></i>
+     </button>
+    </div>
+    <nav aria-label="Mobile menu" class="hidden md:hidden bg-white border-t border-gray-200 rounded-b-lg" id="mobile-menu">
+     <a class="block px-6 py-3 text-gray-700 hover:bg-gray-100 cursor-pointer" id="mobile-nav-how-it-works">How It Works</a>
+     <a class="block px-6 py-3 text-gray-700 hover:bg-gray-100 cursor-pointer" id="mobile-nav-features">Features</a>
+     <a class="block px-6 py-3 text-gray-700 hover:bg-gray-100 cursor-pointer" id="mobile-nav-get-started">Get Started</a>
+     <a class="block px-6 py-3 text-gray-700 hover:bg-gray-100 cursor-pointer" id="mobile-nav-contact">Contact</a>
+    </nav>
+   </header>
+   <section class="text-center max-w-3xl mx-auto mt-16 mb-20">
+    <h2 class="text-4xl font-extrabold text-gray-900 mb-4">Simulate Your Technical &amp; Behavioral Interviews with AI</h2>
+    <p class="text-gray-700 text-lg">
+     Target your dream role or company, practice answering real interview questions, and get detailed feedback to improve your skills.
+    </p>
+    <img alt="Illustration of a professional interview simulation with a person talking to a virtual AI assistant on a laptop screen" class="mx-auto mt-8 rounded-lg shadow-lg" height="300" src="https://storage.googleapis.com/a1aa/image/72754160-cd84-4f2d-b5a2-0ebd31f1f897.jpg" width="600"/>
+   </section>
+  </div>
+  <!-- PAGE 2: How It Works -->
+  <div class="hidden flex-grow max-w-7xl mx-auto px-6 py-12 space-y-20 overflow-auto" id="page-how-it-works">
+   <header class="bg-white shadow-md rounded-lg mb-8">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between rounded-lg">
+     <button type="button" aria-label="Back to Home" class="text-blue-600 font-semibold hover:underline focus:outline-none" id="btn-back-home-from-how">← Home</button>
+     <h2 class="text-2xl font-semibold text-gray-900">How It Works</h2>
+     <div class="w-20"></div>
+    </div>
+   </header>
+   <section class="max-w-4xl mx-auto" id="how-it-works-content">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10 text-center">
+     <div>
+      <div class="mx-auto mb-4 w-16 h-16 flex items-center justify-center rounded-full bg-blue-100 text-blue-600 text-2xl font-bold">1</div>
+      <h4 class="text-xl font-semibold mb-2">Input Your Target Role or Company</h4>
+      <p class="text-gray-600">Tell us the role or company you want to prepare for, and our AI will tailor questions specifically for you.</p>
+     </div>
+     <div>
+      <div class="mx-auto mb-4 w-16 h-16 flex items-center justify-center rounded-full bg-blue-100 text-blue-600 text-2xl font-bold">2</div>
+      <h4 class="text-xl font-semibold mb-2">Answer Questions via Text or Voice</h4>
+      <p class="text-gray-600">Practice answering technical and behavioral questions either by typing or speaking your responses.</p>
+     </div>
+     <div>
+      <div class="mx-auto mb-4 w-16 h-16 flex items-center justify-center rounded-full bg-blue-100 text-blue-600 text-2xl font-bold">3</div>
+      <h4 class="text-xl font-semibold mb-2">Receive Detailed Feedback</h4>
+      <p class="text-gray-600">Get structured, actionable feedback on your answers to help you improve and succeed.</p>
+     </div>
+    </div>
+   </section>
+  </div>
+  <!-- PAGE 3: Features -->
+  <div class="hidden flex-grow max-w-7xl mx-auto px-6 py-12 space-y-20 overflow-auto" id="page-features">
+   <header class="bg-white shadow-md rounded-lg mb-8">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between rounded-lg">
+     <button type="button" aria-label="Back to Home" class="text-blue-600 font-semibold hover:underline focus:outline-none" id="btn-back-home-from-features">← Home</button>
+     <h2 class="text-2xl font-semibold text-gray-900">Features</h2>
+     <div class="w-20"></div>
+    </div>
+   </header>
+   <section class="max-w-5xl mx-auto" id="features-content">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+     <div class="flex items-start space-x-4">
+      <i class="fas fa-robot fa-3x text-blue-600 mt-1"></i>
+      <div>
+       <h4 class="text-xl font-semibold mb-1">AI-Powered Question Generation</h4>
+       <p class="text-gray-700">Our AI generates relevant technical and behavioral questions based on your target role or company.</p>
+      </div>
+     </div>
+     <div class="flex items-start space-x-4">
+      <i class="fas fa-microphone fa-3x text-blue-600 mt-1"></i>
+      <div>
+       <h4 class="text-xl font-semibold mb-1">Voice &amp; Text Response Support</h4>
+       <p class="text-gray-700">Practice your answers by typing or speaking, with seamless voice recognition and transcription.</p>
+      </div>
+     </div>
+     <div class="flex items-start space-x-4">
+      <i class="fas fa-comments fa-3x text-blue-600 mt-1"></i>
+      <div>
+       <h4 class="text-xl font-semibold mb-1">Structured Feedback &amp; Scoring</h4>
+       <p class="text-gray-700">Receive detailed feedback on content, clarity, confidence, and technical accuracy to improve your performance.</p>
+      </div>
+     </div>
+     <div class="flex items-start space-x-4">
+      <i class="fas fa-chart-line fa-3x text-blue-600 mt-1"></i>
+      <div>
+       <h4 class="text-xl font-semibold mb-1">Progress Tracking &amp; Insights</h4>
+       <p class="text-gray-700">Track your improvement over time with personalized insights and recommendations.</p>
+      </div>
+     </div>
+    </div>
+   </section>
+  </div>
+  <!-- PAGE 4: Contact -->
+  <div class="hidden flex-grow max-w-7xl mx-auto px-6 py-12 space-y-20 overflow-auto" id="page-contact">
+   <header class="bg-white shadow-md rounded-lg mb-8">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between rounded-lg">
+     <button type="button" aria-label="Back to Home" class="text-blue-600 font-semibold hover:underline focus:outline-none" id="btn-back-home-from-contact">← Home</button>
+     <h2 class="text-2xl font-semibold text-gray-900">Contact Us</h2>
+     <div class="w-20"></div>
+    </div>
+   </header>
+   <section class="max-w-4xl mx-auto" id="contact-content">
+    <p class="text-center text-gray-600">Contact us: <a class="text-blue-600 hover:underline" href="mailto:support@prepmate.ai">support@prepmate.ai</a></p>
+   </section>
+  </div>
+  <!-- PAGE 5: Simulation -->
+  <div class="hidden flex-grow max-w-7xl mx-auto px-6 py-12 overflow-auto" id="page-simulation">
+   <header class="bg-white shadow-md rounded-lg mb-8">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between rounded-lg">
+     <div class="flex items-center space-x-3">
+      <img alt="Logo with AI letters in blue and white background, modern style" class="w-12 h-12 rounded-md" height="48" src="https://storage.googleapis.com/a1aa/image/ffdddd8b-da87-4345-1e02-6caba44bc3a0.jpg" width="48"/>
+      <h1 class="text-2xl font-semibold text-gray-900">PrepMate</h1>
+     </div>
+     <button type="button" aria-label="Back to Home" class="text-blue-600 font-semibold hover:underline focus:outline-none" id="btn-back-home-from-simulation">← Home</button>
+    </div>
+   </header>
+   <section class="max-w-3xl mx-auto bg-white rounded-lg shadow-lg p-8 border border-gray-200" id="start">
+    <h3 class="text-3xl font-semibold text-gray-900 mb-6 text-center">Start Your Interview Mockup</h3>
+    <form class="space-y-6" id="interview-form-sim">
+     <div>
+      <label class="block text-gray-700 font-medium mb-2" for="role-company-sim">Target Role or Company</label>
+      <input class="w-full border border-gray-300 rounded-md px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-transparent" id="role-company-sim" name="roleCompany" placeholder="e.g. Software Engineer at Google" required type="text"/>
+     </div>
+     <div>
+      <label class="block text-gray-700 font-medium mb-2" for="response-mode-sim">Response Mode</label>
+      <select class="w-full border border-gray-300 rounded-md px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-transparent" id="response-mode-sim" name="responseMode">
+       <option selected value="text">Text</option>
+       <option value="voice">Voice</option>
+      </select>
+     </div>
+     <button class="w-full bg-blue-600 text-white font-semibold py-3 rounded-md hover:bg-blue-700 transition" type="submit">Start Simulation</button>
+    </form>
+   </section>
+   <section class="max-w-4xl mx-auto mt-16 bg-white rounded-lg shadow-lg p-8 border border-gray-200 hidden" id="simulation-area">
+    <h3 class="text-2xl font-semibold text-gray-900 mb-6" id="simulation-title">Interview Simulation</h3>
+    <div class="mb-6 text-gray-800 text-lg" id="question-container"></div>
+    <form class="space-y-4" id="answer-form">
+     <label class="block font-medium text-gray-700" for="answer-input">Your Answer</label>
+     <textarea class="w-full border border-gray-300 rounded-md px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-transparent" id="answer-input" placeholder="Type your answer here..." required rows="5"></textarea>
+     <button class="bg-blue-600 text-white font-semibold py-3 rounded-md hover:bg-blue-700 transition" type="submit">Submit Answer</button>
+    </form>
+    <div class="mt-8 hidden" id="feedback-container">
+     <h4 class="text-xl font-semibold text-gray-900 mb-4">Feedback</h4>
+     <div class="space-y-4 text-gray-700" id="feedback-content"></div>
+     <button class="mt-6 bg-green-600 text-white font-semibold py-3 rounded-md hover:bg-green-700 transition" id="next-question-btn">Next Question</button>
+    </div>
+   </section>
+  </div>
+  <footer class="bg-white border-t border-gray-200 py-8 text-center text-gray-600 text-sm">
+    <p>© 2025 PrepMate. All rights reserved.</p>
+    <p class="mt-2">Contact us: <a class="text-blue-600 hover:underline" href="mailto:support@prepmate.ai">support@prepmate.ai</a></p>
+  </footer>
+  <script>
+   // Navigation and page management
+   const pageHome = document.getElementById("page-home");
+   const pageHowItWorks = document.getElementById("page-how-it-works");
+   const pageFeatures = document.getElementById("page-features");
+   const pageContact = document.getElementById("page-contact");
+   const pageSimulation = document.getElementById("page-simulation");
+
+   // Header nav links desktop
+   const navHowItWorks = document.getElementById("nav-how-it-works");
+   const navFeatures = document.getElementById("nav-features");
+   const navGetStarted = document.getElementById("nav-get-started");
+   const navContact = document.getElementById("nav-contact");
+
+   // Header nav links mobile
+   const mobileNavHowItWorks = document.getElementById("mobile-nav-how-it-works");
+   const mobileNavFeatures = document.getElementById("mobile-nav-features");
+   const mobileNavGetStarted = document.getElementById("mobile-nav-get-started");
+   const mobileNavContact = document.getElementById("mobile-nav-contact");
+
+   // Mobile menu toggle
+   const mobileMenuButton = document.getElementById("mobile-menu-button");
+   const mobileMenu = document.getElementById("mobile-menu");
+   mobileMenuButton.addEventListener("click", () => {
+     const isHidden = mobileMenu.classList.toggle("hidden");
+     mobileMenuButton.setAttribute("aria-expanded", !isHidden);
+   });
+
+   // Navigation helper function
+   function showPage(page) {
+     pageHome.classList.add("hidden");
+     pageHowItWorks.classList.add("hidden");
+     pageFeatures.classList.add("hidden");
+     pageContact.classList.add("hidden");
+     pageSimulation.classList.add("hidden");
+     page.classList.remove("hidden");
+     // Close mobile menu if open
+     if (!mobileMenu.classList.contains("hidden")) {
+       mobileMenu.classList.add("hidden");
+       mobileMenuButton.setAttribute("aria-expanded", "false");
+     }
+     // Scroll to top on page change
+     window.scrollTo({ top: 0, behavior: "smooth" });
+   }
+
+   // Navigation event listeners desktop
+   navHowItWorks.addEventListener("click", () => { showPage(pageHowItWorks); });
+   navFeatures.addEventListener("click", () => { showPage(pageFeatures); });
+   navGetStarted.addEventListener("click", () => { showPage(pageSimulation); });
+   navContact.addEventListener("click", () => { showPage(pageContact); });
+
+   // Navigation event listeners mobile
+   mobileNavHowItWorks.addEventListener("click", () => { showPage(pageHowItWorks); });
+   mobileNavFeatures.addEventListener("click", () => { showPage(pageFeatures); });
+   mobileNavGetStarted.addEventListener("click", () => { showPage(pageSimulation); });
+   mobileNavContact.addEventListener("click", () => { showPage(pageContact); });
+
+   // Back to home buttons
+   const btnBackHomeFromHow = document.getElementById("btn-back-home-from-how");
+   const btnBackHomeFromFeatures = document.getElementById("btn-back-home-from-features");
+   const btnBackHomeFromContact = document.getElementById("btn-back-home-from-contact");
+   const btnBackHomeFromSimulation = document.getElementById("btn-back-home-from-simulation");
+
+   btnBackHomeFromHow.addEventListener("click", () => { showPage(pageHome); });
+   btnBackHomeFromFeatures.addEventListener("click", () => { showPage(pageHome); });
+   btnBackHomeFromContact.addEventListener("click", () => { showPage(pageHome); });
+   btnBackHomeFromSimulation.addEventListener("click", () => { showPage(pageHome); });
+
+   // Interview simulation logic (mocked for demonstration)
+   const interviewFormSim = document.getElementById("interview-form-sim");
+   const simulationArea = document.getElementById("simulation-area");
+   const simulationTitle = document.getElementById("simulation-title");
+   const questionContainer = document.getElementById("question-container");
+   const answerForm = document.getElementById("answer-form");
+   const answerInput = document.getElementById("answer-input");
+   const feedbackContainer = document.getElementById("feedback-container");
+   const feedbackContent = document.getElementById("feedback-content");
+   const nextQuestionBtn = document.getElementById("next-question-btn");
+   const responseModeSelectSim = document.getElementById("response-mode-sim");
+
+   // Sample questions database (would be AI generated in real app)
+   const sampleQuestions = {
+     "software engineer": [
+       { question: "Explain the difference between a process and a thread in operating systems.", type: "technical" },
+       { question: "Describe a challenging bug you encountered and how you resolved it.", type: "behavioral" },
+       { question: "How do you ensure your code is maintainable and scalable?", type: "technical" },
+       { question: "Tell me about a time you had to work under pressure to meet a deadline.", type: "behavioral" },
+       { question: "What are the key principles of Object-Oriented Programming?", type: "technical" },
+     ],
+     google: [
+       { question: "How would you design a scalable system to handle millions of users?", type: "technical" },
+       { question: "Describe a time when you had to collaborate with a difficult team member.", type: "behavioral" },
+       { question: "Explain the concept of MapReduce and its use cases.", type: "technical" },
+       { question: "How do you prioritize tasks when working on multiple projects?", type: "behavioral" },
+       { question: "What strategies do you use to optimize algorithms for performance?", type: "technical" },
+     ],
+     default: [
+       { question: "Tell me about yourself and why you are interested in this role.", type: "behavioral" },
+       { question: "What are your strengths and weaknesses?", type: "behavioral" },
+       { question: "Describe a situation where you demonstrated leadership.", type: "behavioral" },
+       { question: "Explain a technical concept you are passionate about.", type: "technical" },
+       { question: "How do you handle failure or setbacks?", type: "behavioral" },
+     ],
+   };
+
+   let currentQuestions = [];
+   let currentIndex = 0;
+   let currentRoleCompany = "";
+   let responseMode = "text";
+
+   function getQuestionsForRoleCompany(input) {
+     const lowerInput = input.toLowerCase();
+     if (lowerInput.includes("software engineer")) return sampleQuestions["software engineer"];
+     if (lowerInput.includes("google")) return sampleQuestions["google"];
+     return sampleQuestions["default"];
+   }
+
+   function displayQuestion(index) {
+     if (index >= currentQuestions.length) {
+       questionContainer.textContent = "You have completed all questions. Great job!";
+       answerForm.style.display = "none";
+       feedbackContainer.style.display = "none";
+       return;
+     }
+     const q = currentQuestions[index];
+     questionContainer.textContent = q.question;
+     answerInput.value = "";
+     feedbackContainer.style.display = "none";
+     answerForm.style.display = "block";
+
+     if (responseMode === "voice") {
+       startVoiceRecognition();
+     } else {
+       stopVoiceRecognition();
+     }
+   }
+
+   function generateFeedback(answer, question) {
+     return {
+       content: "Your answer was clear and addressed the question well. Try to include more specific examples next time.",
+       clarity: "Good",
+       confidence: "Moderate",
+       technicalAccuracy: question.type === "technical" ? "Accurate" : "N/A",
+       improvementAreas: [
+         "Provide more detailed examples",
+         "Speak with more confidence",
+         "Structure your answers using STAR method",
+       ],
+     };
+   }
+
+   function renderFeedback(feedback) {
+     feedbackContent.innerHTML = '';
+     const content = document.createElement('p');
+     content.textContent = feedback.content;
+     feedbackContent.appendChild(content);
+     const ul1 = document.createElement('ul');
+     ul1.className = 'list-disc list-inside space-y-1';
+     ['Clarity', 'Confidence', 'Technical Accuracy'].forEach(key => {
+       const li = document.createElement('li');
+       li.innerHTML = <strong>${key}:</strong> ${feedback[key.toLowerCase().replace(' ', '')]};
+       ul1.appendChild(li);
+     });
+     feedbackContent.appendChild(ul1);
+     const p = document.createElement('p');
+     p.innerHTML = '<strong>Areas to Improve:</strong>';
+     feedbackContent.appendChild(p);
+     const ul2 = document.createElement('ul');
+     ul2.className = 'list-disc list-inside space-y-1';
+     feedback.improvementAreas.forEach(area => {
+       const li = document.createElement('li');
+       li.textContent = area;
+       ul2.appendChild(li);
+     });
+     feedbackContent.appendChild(ul2);
+     feedbackContainer.style.display = "block";
+     answerForm.style.display = "none";
+   }
+
+   interviewFormSim.addEventListener("submit", (e) => {
+     e.preventDefault();
+     currentRoleCompany = e.target.roleCompany.value.trim();
+     responseMode = e.target.responseMode.value;
+     currentQuestions = getQuestionsForRoleCompany(currentRoleCompany);
+     currentIndex = 0;
+     simulationTitle.textContent = `Interview Simulation for "${currentRoleCompany}"`;
+     simulationArea.classList.remove("hidden");
+     displayQuestion(currentIndex);
+     window.scrollTo({ top: simulationArea.offsetTop - 20, behavior: "smooth" });
+   });
+
+   answerForm.addEventListener("submit", (e) => {
+     e.preventDefault();
+     const answer = answerInput.value.trim();
+     if (!answer) return;
+     const question = currentQuestions[currentIndex];
+     const feedback = generateFeedback(answer, question);
+     renderFeedback(feedback);
+   });
+
+   nextQuestionBtn.addEventListener("click", () => {
+     currentIndex++;
+     displayQuestion(currentIndex);
+   });
+
+   let recognition;
+   let isRecognizing = false;
+
+   function startVoiceRecognition() {
+     try {
+       if (!("webkitSpeechRecognition" in window) && !("SpeechRecognition" in window)) {
+         answerInput.placeholder = "Voice recognition not supported in this browser.";
+         responseModeSelectSim.value = "text";
+         responseMode = "text";
+         return;
+       }
+       const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+       recognition = new SpeechRecognition();
+       recognition.lang = "en-US";
+       recognition.interimResults = false;
+       recognition.maxAlternatives = 1;
+       recognition.continuous = false;
+
+       recognition.onstart = () => {
+         isRecognizing = true;
+         answerInput.placeholder = "Listening... Please speak your answer.";
+       };
+
+       recognition.onresult = (event) => {
+         const transcript = event.results[0][0].transcript;
+         answerInput.value = transcript;
+       };
+
+       recognition.onerror = (event) => {
+         console.error("Speech recognition error", event.error);
+         answerInput.placeholder = "Voice recognition error. Please type your answer.";
+       };
+
+       recognition.onend = () => {
+         isRecognizing = false;
+         answerInput.placeholder = "Type your answer here...";
+       };
+
+       recognition.start();
+     } catch (error) {
+       console.error("Voice recognition setup failed:", error);
+       answerInput.placeholder = "Voice recognition setup failed.";
+     }
+   }
+
+   function stopVoiceRecognition() {
+     if (recognition && isRecognizing) {
+       recognition.stop();
+     }
+   }
+
+   responseModeSelectSim.addEventListener("change", (e) => {
+     responseMode = e.target.value;
+     if (responseMode === "voice" && !simulationArea.classList.contains("hidden")) {
+       startVoiceRecognition();
+     } else {
+       stopVoiceRecognition();
+     }
+   });
+
+   showPage(pageHome);
+  </script>
+ </body>
+</html>
